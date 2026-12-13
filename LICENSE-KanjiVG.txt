@@ -1,0 +1,1 @@
+KanjiVG stroke data: Copyright (C) 2009/2010/2011 Ulrich Apel. Source: https://kanjivg.tagaini.net/ ; release 20260714, https://github.com/KanjiVG/kanjivg . CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ . Adaptation: extracted SVG path data, displayed with animation and guides; extracted data under CC BY-SA 3.0.
